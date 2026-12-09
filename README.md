@@ -1,15 +1,113 @@
+<div align="center">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Aryanbeltharia) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aaryann787) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aryanbeltharia) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/aryanbeltharia) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryanbeltharia1419@gmail.com) 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · aryan1419</sub></p>
+<h1>Aryan Beltharia</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>A Student</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Greater Noida, Uttarpradesh</sub></p>
+<p><a href="https://github.com/aryan1419">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/aryan-beltharia-318594236">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/206106319?u=cf8958bda25fd635eb8700b3647aae1e5fbefd38&amp;v=4" width="180" alt="Aryan Beltharia GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Aryan1419&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Aryan1419&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aryan1419&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<h2>What teams can evaluate quickly</h2>
 
----
-[![](https://visitcount.itsvg.in/api?id=Aryan1419&icon=0&color=0)](https://visitcount.itsvg.in)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>158 contributions · 38 active days</p></td>
+</tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p><sub>A Student</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>158</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=aryan1419"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Aryan Beltharia GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&repos=aryan1419%2FTHESHADOWBRIDGE%2Caryan1419%2FPORTFOLIO%2Caryan1419%2FFITPRO%2Caryan1419%2FAryan1419&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&repos=aryan1419%2FTHESHADOWBRIDGE%2Caryan1419%2FPORTFOLIO%2Caryan1419%2FFITPRO%2Caryan1419%2FAryan1419&v=recruiter-projects-1&mode=dark" width="100%" alt="Aryan Beltharia selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Aryan1419/THESHADOWBRIDGE">THESHADOWBRIDGE</a></h3>
+<p>Tutor Webapp</p>
+<p><sub>TypeScript · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/Aryan1419/THESHADOWBRIDGE">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Aryan1419/PORTFOLIO">PORTFOLIO</a></h3><p>My Portflio</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Aryan1419/FITPRO">FITPRO</a></h3><p>SPORT SOLUTION</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Aryan1419/Aryan1419">Aryan1419</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Aryan Beltharia technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="33%" align="center"><strong>TypeScript</strong><br /><sub>84% of public code</sub></td>
+<td width="33%" align="center"><strong>JavaScript</strong><br /><sub>15% of public code</sub></td>
+<td width="33%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=aryan1419&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206106319%3Fu%3Dcf8958bda25fd635eb8700b3647aae1e5fbefd38%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Aryan Beltharia contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/aryan1419">GitHub</a><br /><a href="https://www.linkedin.com/in/aryan-beltharia-318594236">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Aryan Beltharia · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aryan1419">GitSkins</a></sub></p>
