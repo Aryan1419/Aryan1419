@@ -69,8 +69,6 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aryan1419/PORTFOLIO">PORTFOLIO</a></h3><p>My Portflio</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Aryan1419/FITPRO">FITPRO</a></h3><p>SPORT SOLUTION</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/Aryan1419/Aryan1419">Aryan1419</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
 </tr>
 </table>
@@ -110,4 +108,3 @@
 </tr>
 </table>
 
-<p align="center"><sub>Aryan Beltharia · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aryan1419">GitSkins</a></sub></p>
